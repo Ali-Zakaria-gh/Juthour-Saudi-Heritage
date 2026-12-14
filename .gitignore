@@ -1,0 +1,11 @@
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Videos & large archives
+*.mp4
+*.mov
+*.zip
