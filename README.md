@@ -1,5 +1,7 @@
 # Juthour (جذور) — Interactive Saudi Heritage Web Prototype
 
+**Live Demo:** [https://ali-zakaria-gh.github.io/Juthour-Saudi-Heritage/](https://ali-zakaria-gh.github.io/Juthour-Saudi-Heritage/)
+
 **Juthour (جذور)** is an Arabic RTL interactive frontend web prototype designed to showcase the historical landmarks and cultural heritage of Saudi Arabia through an interactive map, guided heritage cards, accessibility tools, and a simulated Augmented Reality (AR) landmark scanner.
 
 > **Note:** This repository contains a **static frontend hackathon prototype** built with HTML5, CSS3, and Vanilla JavaScript (no backend or external API keys required). Features such as the AR landmark scan and chatbot assistant run locally as interactive client-side simulations.
